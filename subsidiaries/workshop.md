@@ -1,13 +1,13 @@
 ---
 layout: default
 title: The Workshop
-description: Small useful tools the Founder uses every day. Lazy and Playoffs.
+description: Small useful tools the Founder uses every day. Lazy, Playoffs, and Tourney.
 permalink: /subsidiaries/workshop/
 ---
 
 <p class="eyebrow">OPERATING SUBSIDIARY</p>
 <h1>The Workshop</h1>
-<p class="dek"><em>Small useful tools, AI-built under Founder direction. Two products in regular personal use.</em></p>
+<p class="dek"><em>Small useful tools, AI-built under Founder direction. Three products in regular personal use.</em></p>
 
 ## Mission
 
@@ -18,7 +18,7 @@ Build and ship small, single-purpose CLI tools the Founder uses every day. Produ
 <dl class="subsidiary-fact">
   <dt>Direction</dt><dd>Founder-led. Persona-staffed. AI-implemented.</dd>
   <dt>Domain holdings</dt><dd>0. Distribution via GitHub only.</dd>
-  <dt>Operating principle</dt><dd>If it's longer than one file, it's a different subsidiary's problem.</dd>
+  <dt>Operating principle</dt><dd>If it's longer than one file, it's a different subsidiary's problem. <em>(One standing variance: Filing No. 2026-06-29-001.)</em></dd>
 </dl>
 
 ## Products
@@ -48,8 +48,25 @@ RECENT
 
 Repository: <code>github.com/maxspevack/playoffs</code>.
 
+### Tourney
+
+Rank any list of things by voting on head-to-head matchups, two at a time. A Glicko-2 rating engine with a Bradley-Terry final pass, so an early loss to an eventual champion does not bury a good item. Stdlib only; votes persist to SQLite, so you can stop and resume across as many sittings as you like.
+
+```
+example   vote #37   phase 2   12 still in contention   (~84 suggested)
+
+   [1]  Rust
+   [2]  Go
+
+   1/2 pick  ·  s skip  ·  u undo  ·  l standings  ·  q save & quit
+```
+
+Tourney is the first Workshop product to exceed one file. It ships under a formal variance to the subsidiary's operating principle (Filing No. 2026-06-29-001): the constraint was always *one purpose*; *one file* was the usual consequence.
+
+Repository: <code>github.com/maxspevack/tourney</code>.
+
 ## Status
 
-Operational. Both products in active personal use by the Founder. No customer support is offered, as there are no customers.
+Operational. All three products in active personal use by the Founder. No customer support is offered, as there are no customers.
 
 <p class="filing-signoff" style="text-align: left;"><em>Domain holdings: zero (0). Distribution channel: GitHub.</em></p>

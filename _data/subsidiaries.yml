@@ -38,6 +38,7 @@
   card_items:
     - "Lazy · CLI task manager"
     - "Playoffs · NHL/NBA dashboard"
+    - "Tourney · head-to-head ranker"
 
 - key: family-office
   name: Family Office
