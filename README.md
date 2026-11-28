@@ -35,9 +35,25 @@ In the GitHub repo settings: **Settings → Pages → Source** must be set to **
 
 `assets/img/` contains 9 persona portraits (`personnel/`), 4 subsidiary wax seals
 (`seals/`, transparent PNG), the LulzCorp corporate stamp (`lulzcorp-stamp.png`,
-transparent), and the social-card image (`og-image.jpg`). Favicons live at the repo
-root. Assets were generated in Google AI Studio and processed locally with
-ImageMagick (flood-fill for seal transparency, JPEG q85 + progressive for portraits).
+transparent), the wordmark (`lulzcorp-wordmark.svg`), and the social-card image
+(`og-image.jpg`). Favicons live at the repo root. Assets were generated in Google
+AI Studio and processed locally with ImageMagick (flood-fill for seal transparency,
+JPEG q85 + progressive for portraits).
+
+## The wordmark
+
+There is one LULZCORP wordmark: the bold slab serif of the corporate stamp.
+
+| Surface | File | How it carries the mark |
+|---------|------|-------------------------|
+| Masthead | `assets/img/lulzcorp-wordmark.svg` | The stamp's letterforms, traced to a clean vector, in oxblood `#7a1f1f` |
+| Filing letterhead | `assets/img/lulzcorp-stamp.png` | The stamp itself |
+| Social card | `assets/img/og-image.jpg` | The stamp set on the aged-paper card |
+| Favicon | `favicon*`, `apple-touch-icon.png` | The wordmark's L in an oxblood ring |
+
+The stamp is the source. A new surface takes the SVG, or the stamp where a document
+stamp fits; it does not set LULZCORP in another typeface. Special Elite stays the
+heading face and is no longer used for the wordmark.
 
 ## Single source of truth
 

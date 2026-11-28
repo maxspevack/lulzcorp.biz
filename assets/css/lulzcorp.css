@@ -1,5 +1,5 @@
 /* LulzCorp — Corporate Filing aesthetic.
- * Cream paper, ink, slate, oxblood. Special Elite for headers/wordmark.
+ * Cream paper, ink, slate, oxblood. Special Elite for headers; the wordmark is an image.
  * Sister site to spevack.org; same fonts, denser document feel. */
 
 :root {
@@ -41,15 +41,16 @@ body {
     margin: 0 auto;
 }
 .wordmark {
-    font-family: var(--font-head);
-    font-size: 3.6em;
-    color: var(--ink);
-    text-decoration: none;
-    letter-spacing: 4px;
-    display: inline-block;
-    line-height: 1;
+    display: block;
+    width: min(360px, 86%);
+    margin: 4px auto 20px auto;
 }
-.wordmark:hover { color: var(--oxblood); }
+.wordmark img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+.wordmark:hover img { opacity: 0.85; }
 .masthead-tagline {
     font-family: var(--font-mono);
     font-style: italic;
