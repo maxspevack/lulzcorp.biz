@@ -343,6 +343,7 @@ table th {
     height: auto;
     display: inline-block;
     opacity: 0.92;
+    transform: rotate(-2.5deg); /* applied ink, not a second logo */
 }
 .filing-header {
     border-bottom: 4px double var(--ink);
