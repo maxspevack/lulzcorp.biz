@@ -18,14 +18,14 @@ Build a Glass-Box news engine and operate its publication portfolio. Every edito
 <dl class="subsidiary-fact">
   <dt>Editor-in-Chief</dt><dd>Glenn (<code>lulz.media.glenn</code>)</dd>
   <dt>Engine</dt><dd><a href="https://fishwrap.org">fishwrap.org</a> · distributed as <code>ghcr.io/maxspevack/fishwrap</code></dd>
-  <dt>Flagship publication</dt><dd><a href="https://dailyclamour.com">The Daily Clamour</a> · live production · refreshes 04:00 Pacific</dd>
-  <dt>Demo editions</dt><dd>The Zero Day (cybersecurity) · The Hallucination (AI research) · The ShowRunner (entertainment) — all served from <code>fishwrap.org/demo/</code></dd>
+  <dt>Flagship publication</dt><dd><a href="https://dailyclamour.com">The Daily Clamour</a> · live production · one edition a day, by about 6:00 AM Pacific</dd>
+  <dt>Demo edition</dt><dd>The Vanilla, rebuilt daily from the engine's main branch, at <code>fishwrap.org/demo/vanilla/</code></dd>
   <dt>Operating principle</dt><dd>Auditable byline records. Token-bucket rate limiting. Memento-pattern article retention.</dd>
 </dl>
 
 ## The Engine
 
-Fishwrap is a Glass-Box news engine that transforms RSS feeds, Reddit threads, and Hacker News into finite, auditable HTML editions. The engine ships as a signed OCI image. Downstream products — newsletters, intranets, personal news pages — pull the image, mount a config, and run it.
+Fishwrap is a Glass-Box news engine that transforms RSS feeds into finite, auditable HTML editions. The engine ships as a signed OCI image. Downstream products — newsletters, intranets, personal news pages — pull the image, mount a config, and run it.
 
 A hosted-instance offering is anticipated on `fishwrap.io`. Pricing model and timeline are undetermined. The Editor reports moderate progress.
 
